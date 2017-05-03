@@ -6,7 +6,7 @@ sqlite
     - USER_ID text (pk)
     - PASSWORD text
     - USER_NAME text
-    - ENABLE integer
+    - AUTH_LEVEL integer
     - USER_PIC_ID integer
 
 ## BOOK
