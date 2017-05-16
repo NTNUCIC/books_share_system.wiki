@@ -1,1 +1,1 @@
-Welcome to the books_share_system wiki!
+Welcome to the NTNUCIC book sharing system wiki!
