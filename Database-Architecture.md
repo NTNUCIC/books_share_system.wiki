@@ -14,11 +14,14 @@ sqlite
     - OWNER_ID text
     - BOOK_NAME text
     - BOOK_DESC text
-    - BOOK_PIC_ID integer
     - DEPOSIT integer
     - REMARK text
     - BORROW_STATUS integer
     - APPLICANT_ID text
+
+## BOOK_PIC
+    -BOOK_ID integer (pk)
+    -FILE_ID integer (pk)
 
 ## FILE
     - FILE_ID integer (pk)
